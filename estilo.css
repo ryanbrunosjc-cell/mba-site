@@ -332,3 +332,52 @@ svg{width:1em;height:1em;flex:none}
 
 /* Medição de contraste (WCAG 2.x, luminância relativa), feita em 01/12/2026 com contraste.py:
    ver os valores comentados em :root. Todo texto de corpo passa 4,5:1 sobre o fundo onde é usado. */
+
+/* ---------- páginas-resposta (uma pergunta por página, geradas por gerar_paginas.py) ---------- */
+.artigo-topo{max-width:860px;margin:0 auto;padding:150px clamp(18px,5vw,40px) 56px}
+.artigo-topo h1{font-size:clamp(40px,5.4vw,72px);line-height:1;margin-bottom:24px}
+.trilha{display:flex;gap:10px;font-size:13px;color:var(--apagado);margin-bottom:26px}
+.trilha a{color:var(--tiffany);text-decoration:none}
+.artigo-meta{margin:0;font-size:14px;color:var(--apagado)}
+.artigo-meta strong{color:var(--texto)}
+.artigo-corpo{padding:64px clamp(18px,5vw,40px) 72px}
+.artigo-corpo > *{max-width:760px;margin-left:auto;margin-right:auto}
+.artigo-corpo h2{font-size:clamp(28px,3vw,40px);margin:52px 0 18px}
+.artigo-corpo p,.artigo-corpo li{font-size:17.5px;line-height:1.75;color:var(--tinta2)}
+.artigo-corpo strong{color:var(--tinta)}
+.artigo-corpo a{color:var(--petroleo);font-weight:600}
+.artigo-corpo ol,.artigo-corpo ul{padding-left:1.3em}
+.artigo-corpo li{margin-bottom:10px}
+.artigo-corpo li::marker{color:var(--petroleo);font-weight:600}
+.resposta{padding:28px 30px;background:#fff;border:1px solid var(--linha-cla);border-left:3px solid var(--petroleo);border-radius:var(--raio)}
+.resposta p{margin:0}
+.resposta p + p{color:var(--tinta);font-size:19px;line-height:1.65}
+.resposta-rot{font:600 11px/1 var(--sans) !important;letter-spacing:.22em;text-transform:uppercase;color:var(--petroleo) !important;margin-bottom:12px !important}
+.tabela{overflow-x:auto;margin:26px auto}
+.tabela table{width:100%;border-collapse:collapse;background:#fff;font-size:15.5px;min-width:420px}
+.tabela caption{caption-side:bottom;text-align:left;font-size:13px;color:var(--tinta2);padding-top:10px}
+.tabela th,.tabela td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--linha-cla)}
+.tabela th{font:600 12px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--tinta2);background:#FAF8F3}
+.tabela td:last-child{font-weight:600;color:var(--petroleo)}
+.artigo-chamada{margin-top:56px;padding:36px 34px;background:var(--noir);color:var(--texto);border-radius:var(--raio)}
+.artigo-chamada .cab-rot{color:var(--tiffany)}
+.artigo-chamada-tit{font:500 clamp(26px,2.6vw,34px)/1.15 var(--serif) !important;color:var(--texto) !important;margin:0 0 24px}
+.artigo-faq h2{margin-top:64px}
+.artigo-faq .faq details{border-color:var(--linha-cla)}
+.artigo-faq .faq summary{color:var(--tinta)}
+.artigo-faq .faq summary::after{color:var(--petroleo)}
+.artigo-faq .faq details p{color:var(--tinta2)}
+.autora{display:flex;gap:24px;align-items:center;margin-top:56px;padding-top:32px;border-top:1px solid var(--linha-cla)}
+.autora img{width:96px;height:96px;object-fit:cover;object-position:50% 15%;border-radius:var(--raio);flex:none}
+.autora p{margin:0;font-size:15px}
+.autora-nome{font:500 24px/1.2 var(--serif) !important;color:var(--tinta) !important;margin-bottom:6px !important}
+.guias{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.guia{position:relative;display:flex;flex-direction:column;gap:10px;padding:26px 24px 54px;background:var(--painel);border:1px solid var(--linha-esc);border-radius:var(--raio);text-decoration:none;transition:border-color .25s,transform .25s}
+.guia:hover{border-color:var(--tiffany);transform:translateY(-3px)}
+.guia span{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--tiffany)}
+.guia strong{font:500 23px/1.2 var(--serif);color:var(--texto)}
+.guia svg{position:absolute;left:24px;bottom:22px;width:20px;height:20px;color:var(--tiffany);transition:transform .25s}
+.guia:hover svg{transform:translateX(5px)}
+@media (max-width:980px){.guias{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.guias{grid-template-columns:1fr}.autora{align-items:flex-start}.artigo-topo{padding-top:120px}}
+.artigo-corpo .nota-lei{font-size:12.5px;line-height:1.6;color:#5E6665;margin-top:32px}

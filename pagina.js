@@ -110,10 +110,12 @@
     var y = window.scrollY, h = document.documentElement.scrollHeight - innerHeight;
     topo.classList.toggle("rolou", y > 20);
     barra.style.transform = "scaleX(" + (h > 0 ? y / h : 0) + ")";
-    flutua.classList.toggle("mostra", y > hero.offsetHeight * 0.7);
+    if (flutua) flutua.classList.toggle("mostra", y > (hero ? hero.offsetHeight * 0.7 : 500));
     var meio = y + innerHeight * 0.45;
     links.forEach(function (a) {
-      var s = document.querySelector(a.getAttribute("href"));
+      var href = a.getAttribute("href");
+      if (href.charAt(0) !== "#") return; /* nas páginas-resposta o menu aponta para a home */
+      var s = document.querySelector(href);
       a.classList.toggle("ativo", s && s.offsetTop <= meio && s.offsetTop + s.offsetHeight > meio);
     });
   }
